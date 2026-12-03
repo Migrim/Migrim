@@ -7,6 +7,7 @@
 
 ## Projects in Development
 
+- **Claude Design-Studio**: A native macOS app for making designs with Claude. 
 - **OTP-Manager Refactored**: Securely manage one-time passwords with ease.
 - More to come.
 
