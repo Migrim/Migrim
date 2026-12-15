@@ -1,6 +1,6 @@
-### hi, i'm Migrim 🏳️‍⚧️
+# Heyyy, i'm Migrim 🏳️‍⚧️
  
-i like clean design and small details that make things feel nice to use.
+i like clean design and small details that make things feel nice to use >w<.
  
 **working on**
  
